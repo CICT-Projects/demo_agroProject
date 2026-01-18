@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Медиа | АгроПортал</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    
+    <header>
+        <div class="nav-container">
+            <div class="logo">AGRO<span>INFO</span></div>
+              <nav class="nav-menu">
+                <a href="index.html">Главная</a>
+                <a href="news.html">Новости</a>
+                <a href="articles.html">Статьи</a>
+                <a href="events.html">Мероприятия</a> 
+                <a href="videos.html">Видеорепортаж</a>                 
+                </nav>            
+        </div>
+    </header>
+
+    <div class="container animate">
+    <h2 class="section-title">Фотоальбом хозяйства</h2>
+    
+    <div class="album-grid">
+        <div class="album-card">
+            <div class="album-img-wrapper">
+                <img src="img/thumb1.jpg" alt="Урожай 2026">
+            </div>
+            <div class="album-info">
+                <h3>Сбор пщеницы в Хатлоне</h3>
+                <p style="color: #666; font-size: 0.9rem;">Дата: 12.01.2026</p>
+            </div>
+        </div>
+
+        <div class="album-card">
+            <div class="album-img-wrapper">
+                <img src="img/thumb2.jpg" alt="Техника">
+            </div>
+            <div class="album-info">
+                <h3>Сбор урожая</h3>
+                <p style="color: #666; font-size: 0.9rem;">Дата: 10.01.2026</p>
+            </div>
+        </div>
+
+        <div class="album-card">
+            <div class="album-img-wrapper">
+                <img src="img/agrotech.jpg" alt="Технологии">
+            </div>
+            <div class="album-info">
+                <h3>Системы полива</h3>
+                <p style="color: #666; font-size: 0.9rem;">Дата: 08.01.2026</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div id="photoModal" class="modal-viewer">
+        <span class="close-viewer">&times;</span>
+        <img id="fullPhoto" src="">
+    </div>
+
+    <script src="js/main.js"></script>
+    <footer style="background: var(--primary); color: white; padding: 60px 0 20px; margin-top: 80px;">
+    <div class="container" style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 40px;">
+        
+        <div style="flex: 1; min-width: 250px;">
+            <div class="logo" style="margin-bottom: 20px;">AGRO<span>INFO</span></div>
+            <p style="opacity: 0.8; font-size: 0.9rem;">Главный информационный ресурс сельского хозяйства Таджикистана. Мы помогаем фермерам внедрять новые технологии.</p>
+        </div>
+
+        <div style="flex: 1; min-width: 150px;">
+            <h4 style="margin-bottom: 20px; color: var(--gold);">Разделы</h4>
+            <ul style="list-style: none; line-height: 2;">
+                <li><a href="index.html" style="color: white; text-decoration: none; opacity: 0.8;">Главная</a></li>
+                <li><a href="news.html" style="color: white; text-decoration: none; opacity: 0.8;">Новости</a></li>
+                <li><a href="articles.html" style="color: white; text-decoration: none; opacity: 0.8;">Статьи</a></li>
+                <li><a href="gallery.html" style="color: white; text-decoration: none; opacity: 0.8;">Галерея</a></li>
+                <li><a href="videos.html" style="color: white; text-decoration: none; opacity: 0.8;">Видеорепортаж</a></li>
+            </ul>
+        </div>
+
+        <div style="flex: 1; min-width: 250px;">
+            <h4 style="margin-bottom: 20px; color: var(--gold);">Контакты</h4>
+            <p style="font-size: 0.9rem; margin-bottom: 10px;">📍 г. Душанбе, ул. Рудаки 123</p>
+            <p style="font-size: 0.9rem; margin-bottom: 10px;">📞 +992 (44) 600-00-00</p>
+            <p style="font-size: 0.9rem; margin-bottom: 10px;">✉️ info@agroportal.tj</p>
+        </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.8rem; opacity: 0.6;">
+        &copy; 2026 AgroInfo Tajikistan. Все права защищены. Разработано для дехканских хозяйств.
+    </div>
+</footer>
+</body>
+</html>

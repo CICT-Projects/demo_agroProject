@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Новости - АгроПортал</title>
+    <link rel="stylesheet" href="css/main.css">
+    <style>
+        .filter-bar { margin-bottom: 30px; display: flex; gap: 10px; flex-wrap: wrap; }
+        .filter-btn { padding: 8px 15px; border: 1px solid var(--primary); background: none; border-radius: 20px; cursor: pointer; }
+        .filter-btn.active { background: var(--primary); color: white; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <div class="logo">AGRO<span>INFO</span></div>
+              <nav class="nav-menu">
+                <a href="index.html">Главная</a>
+                <a href="articles.html">Статьи</a>
+                <a href="gallery.html">Галерея</a>
+                <a href="events.html">Мероприятия</a> 
+                <a href="videos.html">Видеорепортаж</a>                 
+                </nav>            
+        </div>
+    </header>
+
+    <div class="container">
+        <h2 class="section-title">Все новости</h2>
+        
+      <div class="search-filter-panel" style="background: white; padding: 25px; border-radius: 16px; box-shadow: var(--shadow); margin-bottom: 30px;">
+    <div style="display: flex; gap: 15px; flex-wrap: wrap; align-items: flex-end; margin-bottom: 20px;">
+        
+        <div style="flex: 2; min-width: 250px;">
+            <label style="display:block; margin-bottom:8px; font-weight:bold; color: var(--primary);">Поиск новостей:</label>
+            <input type="text" id="newsSearch" placeholder="Начните вводить название..." style="margin:0;">
+        </div>
+
+        <div style="flex: 1; min-width: 150px;">
+            <label style="display:block; margin-bottom:8px; font-weight:bold; color: var(--primary);">Регион:</label>
+            <select id="regionFilter" style="width:100%; padding:12px; border-radius:10px; border:2px solid #edf2f7; outline:none;">
+                <option value="all">Все регионы</option>
+                <option value="dushanbe">Душанбе</option>
+                <option value="khatlon">Хатлон</option>
+                <option value="sughd">Согд</option>
+                <option value="gbao">ГБАО</option>
+            </select>
+        </div>
+
+        <div style="flex: 1; min-width: 150px;">
+            <label style="display:block; margin-bottom:8px; font-weight:bold; color: var(--primary);">Год:</label>
+            <select id="dateFilter" style="width:100%; padding:12px; border-radius:10px; border:2px solid #edf2f7; outline:none;">
+                <option value="all">Все время</option>
+                <option value="2026">2026 год</option>
+                <option value="2025">2025 год</option>
+            </select>
+        </div>
+    </div>
+
+    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; border-top: 1px solid #eee; padding-top: 20px;">
+        <div class="filter-bar" style="margin: 0;">
+            <button class="filter-btn active" data-filter="all">Все темы</button>
+            <button class="filter-btn" data-filter="plants">Растениеводство</button>
+            <button class="filter-btn" data-filter="animals">Животноводство</button>
+            <button class="filter-btn" data-filter="tech">Техника</button>
+        </div>
+
+        <button onclick="location.reload()" style="background: #fff; color: #e74c3c; border: 2px solid #e74c3c; padding: 8px 20px; border-radius: 30px; cursor: pointer; font-weight: bold; transition: 0.3s;" onmouseover="this.style.background='#e74c3c'; this.style.color='#fff'" onmouseout="this.style.background='#fff'; this.style.color='#e74c3c'">
+            ✕ Сбросить фильтры
+        </button>
+    </div>
+</div>
+
+<div class="grid" id="newsGrid">
+    <div class="card" data-category="tech" data-region="khatlon" data-date="2026">
+        <div class="card-img" style="background-image: url('img/news1.jpg');"></div>
+        <div class="card-content">
+            <span class="card-tag">Техника</span>
+            <h3 class="card-title">Дроны в полях Хатлона</h3>
+            <p>Новые технологии помогают дехканам юга страны...</p>
+            <br>
+            <a href="article-single.html" class="btn">Изучить технологии</a>
+        </div>
+    </div>
+    
+    <div class="card" data-category="plants" data-region="sughd" data-date="2025">
+        <div class="card-img" style="background-image: url('img/news2.jpg');"></div>
+        <div class="card-content">
+            <span class="card-tag">Растения</span>
+            <h3 class="card-title">Сбор хлопка в Согде</h3>
+            <p>Итоги прошлого сезона и прогнозы на будущее...</p>
+            <br>
+            <a href="article-single.html" class="btn">Изучить технологии</a>
+        </div>
+    </div>
+</div>
+    </div>
+
+    <footer style="background: var(--primary); color: white; padding: 60px 0 20px; margin-top: 80px;">
+    <div class="container" style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 40px;">
+        
+        <div style="flex: 1; min-width: 250px;">
+            <div class="logo" style="margin-bottom: 20px;">AGRO<span>INFO</span></div>
+            <p style="opacity: 0.8; font-size: 0.9rem;">Главный информационный ресурс сельского хозяйства Таджикистана. Мы помогаем фермерам внедрять новые технологии.</p>
+        </div>
+
+        <div style="flex: 1; min-width: 150px;">
+            <h4 style="margin-bottom: 20px; color: var(--gold);">Разделы</h4>
+            <ul style="list-style: none; line-height: 2;">
+                <li><a href="index.html" style="color: white; text-decoration: none; opacity: 0.8;">Главная</a></li>
+                <li><a href="news.html" style="color: white; text-decoration: none; opacity: 0.8;">Новости</a></li>
+                <li><a href="articles.html" style="color: white; text-decoration: none; opacity: 0.8;">Статьи</a></li>
+                <li><a href="gallery.html" style="color: white; text-decoration: none; opacity: 0.8;">Галерея</a></li>
+                <li><a href="videos.html" style="color: white; text-decoration: none; opacity: 0.8;">Видеорепортаж</a></li>
+            </ul>
+        </div>
+
+        <div style="flex: 1; min-width: 250px;">
+            <h4 style="margin-bottom: 20px; color: var(--gold);">Контакты</h4>
+            <p style="font-size: 0.9rem; margin-bottom: 10px;">📍 г. Душанбе, ул. Рудаки 123</p>
+            <p style="font-size: 0.9rem; margin-bottom: 10px;">📞 +992 (44) 600-00-00</p>
+            <p style="font-size: 0.9rem; margin-bottom: 10px;">✉️ info@agroportal.tj</p>
+        </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.8rem; opacity: 0.6;">
+        &copy; 2026 AgroInfo Tajikistan. Все права защищены. Разработано для дехканских хозяйств.
+    </div>
+</footer>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    // Получаем все элементы управления
+    const searchInput = document.getElementById('newsSearch');
+    const regionSelect = document.getElementById('regionFilter');
+    const dateSelect = document.getElementById('dateFilter');
+    const categoryBtns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.grid .card');
+
+    let activeCategory = 'all';
+
+    function filterNews() {
+        const searchText = searchInput.value.toLowerCase().trim();
+        const selectedRegion = regionSelect.value;
+        const selectedDate = dateSelect.value;
+
+        cards.forEach(card => {
+            // Данные из карточки
+            const title = card.querySelector('.card-title').innerText.toLowerCase();
+            const category = card.getAttribute('data-category') || 'all';
+            const region = card.getAttribute('data-region') || 'all';
+            const date = card.getAttribute('data-date') || 'all';
+
+            // Условия фильтрации
+            const matchesSearch = title.includes(searchText);
+            const matchesCategory = (activeCategory === 'all' || category === activeCategory);
+            const matchesRegion = (selectedRegion === 'all' || region === selectedRegion);
+            const matchesDate = (selectedDate === 'all' || date === selectedDate);
+
+            // Если все условия совпали — показываем
+            if (matchesSearch && matchesCategory && matchesRegion && matchesDate) {
+                card.style.display = 'block';
+                card.style.opacity = '1';
+                card.style.transform = 'translateY(0)';
+            } else {
+                card.style.display = 'none';
+            }
+        });
+    }
+
+    // Слушаем ввод текста
+    if(searchInput) searchInput.addEventListener('input', filterNews);
+    
+    // Слушаем выпадающие списки
+    if(regionSelect) regionSelect.addEventListener('change', filterNews);
+    if(dateSelect) dateSelect.addEventListener('change', filterNews);
+
+    // Слушаем кнопки категорий
+    categoryBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            categoryBtns.forEach(b => b.classList.remove('active'));
+            this.classList.add('active');
+            activeCategory = this.getAttribute('data-filter');
+            filterNews();
+        });
+    });
+
+    console.log("Фильтр готов: найдено карточек - " + cards.length);
+});
+</script>
+
+</body>
+</html>

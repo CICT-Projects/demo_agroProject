@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>АгроПортал - Главная</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <div class="nav-container">
+            <div class="logo">AGRO<span>INFO</span></div>
+            <nav class="nav-menu">
+    <a href="index.html">Главная</a>
+    <a href="news.html">Новости</a>
+    <a href="articles.html">Статьи</a>
+    <a href="gallery.html">Галерея</a>
+    <a href="events.html">Мероприятия</a> 
+
+    <a href="videos.html">Видеорепортаж</a>     
+    <a href="#contact-section" class="btn-contact" style="margin-left:15px; background:var(--gold); color:var(--primary); padding: 5px 15px; border-radius: 20px; text-decoration: none; font-weight: bold;">Контакты</a>
+</nav>
+        </div>
+    </header>
+
+    <section style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('img/hero.jpg') center/cover no-repeat; padding: 100px 0; color: white; text-align: center;">
+    <h1>Информационный портал АПК</h1>
+    <p style="font-size: 1.2rem; margin: 20px 0;">Все технологии и новости сельского хозяйства в одном месте</p>
+    <a href="articles.html" class="btn btn-yellow">Изучить технологии</a>
+</section>
+
+    <div class="container">
+        <h2 class="section-title">Свежие новости</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="card-img">Изображение новости 1</div>
+                <div class="card-content">
+                    <span class="card-tag">Технологии</span>
+                    <h3 class="card-title">Использование дронов в Хатлоне</h3>
+                    <p>Новые методы опрыскивания полей с воздуха показывают результат...</p>
+                    <br><a href="#" class="btn">Читать далее</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img">Изображение новости 2</div>
+                <div class="card-content">
+                    <span class="card-tag">Экспорт</span>
+                    <h3 class="card-title">Экспорт лимонов вырос на 20%</h3>
+                    <p>Основные поставки в этом году пришлись на рынки СНГ...</p>
+                    <br><a href="#" class="btn">Читать далее</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img">Изображение новости 3</div>
+                <div class="card-content">
+                    <span class="card-tag">Господдержка</span>
+                    <h3 class="card-title">Льготные кредиты для дехкан</h3>
+                    <p>Правительство утвердило план поддержки на весенний период...</p>
+                    <br><a href="#" class="btn">Читать далее</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="contact-section" style="padding: 80px 0; background: #f8fdfb;">
+    <div class="container">
+        <div style="text-align: center; margin-bottom: 50px;">
+            <h2 class="section-title">Есть вопросы? Напишите нам!</h2>
+        </div>
+        
+        <div class="grid" style="grid-template-columns: 1fr 1fr; align-items: start;">
+            <form id="contactForm" class="contact-card animate">
+                <input type="text" placeholder="Ваше ФИО" required>
+                <input type="email" placeholder="Ваш Email" required>
+                <textarea placeholder="Ваш вопрос или предложение..." rows="5" required></textarea>
+                <button type="submit" class="btn btn-yellow" style="margin-top: 10px;">Отправить заявку</button>
+            </form>
+
+            <div class="animate" style="padding-left: 20px;">
+                <h3 style="color: var(--primary); margin-bottom: 20px;">Центральный офис</h3>
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div><b>Адрес:</b> Таджикистан, Душанбе, Рудаки 123</div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <div><b>Телефон:</b> +992 44 600 00 00</div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <div><b>Почта:</b> support@agroinfo.tj</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <footer>
+        <p>&copy; 2026 АгроИнфо Таджикистан. Все права защищены.</p>
+    </footer>
+
+</body>
+</html>
